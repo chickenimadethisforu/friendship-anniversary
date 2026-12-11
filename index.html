@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Friendship 💗</title>
+
+<style>
+body {
+  background: #FFE4E1;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 40px 15px;
+  color: #D87991;
+}
+
+.page {
+  background: white;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px #e9b9c5;
+}
+
+button {
+  background: #FFE4E1;
+  color: #D87991;
+  border: 2px solid #D87991;
+  padding: 14px 25px;
+  border-radius: 25px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+#page2 {
+  display: none;
+}
+
+.letter {
+  color: #A85D72;
+  line-height: 1.9;
+  font-size: 17px;
+  text-align: left;
+}
+</style>
+</head>
+
+<body>
+
+<div class="page" id="page1">
+  <h1>HAPPY FRIENDSHIP ANNIVERSARY CHICKEN! 💗</h1>
+  <p>It's been a year we are tg heheheh 🥹</p>
+  <button onclick="nextPage()">OPEN THIS 🌸</button>
+</div>
+
+<div class="page" id="page2">
+  <h1>A LITTLE LETTER FOR YOU 💌</h1>
+
+  <div class="letter">
+    *HAPPY 1 YEAR ANNIVERSARY, MY CHICKEN 🐣❤️*
+
+I don't know where to start. I waited so long to say this.
+
+On 12 December, we became friends and I had no idea we would get this close. I thought I'd write you a cute little paragraph, but look at me, writing a whole essay hehe.
+
+Thank you for being my friend. Thank you for making me feel loved. In such a short time, you became the best part of my life.
+
+Thank you for always texting me to hop on Rolocc, even when you didn't know what I was going through but still your text light up my mood. Thank you for being my happiness, my duo, my partner in every game.
+
+Thank you for waiting for me to come home and play with me. Thank you for not getting annoyed when I fell asleep in the middle of dramas. Thank you for still playing Val with me even when I was trash. Thank you for the memories, for letting me stay, for trusting me, for teaching me so much, and for listening to all my yapping.
+
+When i had no one, but you were there.
+
+Conan, you're special. You deserve all the happiness and may Allah bless you with alot of good health you always smile, make you so successful so you make a lot of good money ;)
+
+Please don't be so hard on yourself. Always Give yourself a chance. Life is not easy ik, but we have to survive. In my eyes, you're really genius, you so good. so keep fighting. And if life gets hard, come to me. I'm always the same Milli for you. Nothing can change me:3
+
+I miss us, sachi. Everything reminds me of you - Valorant, Roblox, Insta, Discord, TikTok, my gallery, my PC. You're everywhere.
+
+I'm sorry if I ever made you uncomfortable, I never wanted to. It did hurt when you went cold, removed me from val or roloc but you don't know how happy I get when you text me to play omg I was so happy even today thank you for playing even tho your ping was high 😭. Thank you for still being here.
+
+Sorry for this big cringe paragraph, I can't stop myself.hehe
+
+I still don't want you to leave.
+Stay. You don't have to text all day, just stay.
+
+- Milli
+<button onclick="nextToMemories()">NEXT PAGE → 🌸</button>
+    </div>
+
+<br>
+<button onclick="backPage()">← GO BACK</button>
+</div>
+
+<div class="page" id="page3" style="display:none;">
+
+<h1>OUR LITTLE MEMORIES 🌸</h1>
+
+<p>One year of friendship and countless memories! 💗</p>
+
+<p>Thank you for every laugh, every game, and every little moment. Here's to many more memories together!</p>
+
+<h2>CHICKEN! 💗</h2>
+
+<button onclick="backToLetter()">← BACK</button>
+</div>
+
+<script>
+function nextPage() {
+  document.getElementById("page1").style.display = "none";
+  document.getElementById("page2").style.display = "block";
+}
+
+function backPage() {
+  document.getElementById("page2").style.display = "none";
+  document.getElementById("page1").style.display = "block";
+}
+
+function nextToMemories() {
+  document.getElementById("page2").style.display = "none";
+  document.getElementById("page3").style.display = "block";
+}
+
+function backToLetter() {
+  document.getElementById("page3").style.display = "none";
+  document.getElementById("page2").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
